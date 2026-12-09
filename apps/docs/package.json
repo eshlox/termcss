@@ -10,8 +10,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^5.18.0",
-    "astro-expressive-code": "^0.41.7",
-    "@eshlox/termcss": "workspace:*"
+    "@eshlox/termcss": "workspace:*",
+    "astro": "7.4.14",
+    "astro-expressive-code": "0.44.4"
   }
 }
